@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# env and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# generated data and reports
+data/
+
+# logs
+*.log
